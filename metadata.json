@@ -1,0 +1,6 @@
+{
+  "name": "SwapShelf — Campus Book Exchange",
+  "description": "Student textbook and book exchange marketplace for Ridgewood Campus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,569 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Books — SwapShelf</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="de848a2d629f315a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97724',
+        'accent-soft': '#FFEDE4',
+        'success': '#1B6B45',
+        'on-success': '#FFFFFF',
+        'success-container': '#CFFBE2',
+        'on-success-container': '#002114',
+        'warning': '#B95E05',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEDE4',
+        'on-warning-container': '#502500',
+        'info': '#27586B',
+        'on-info': '#FFFFFF',
+        'info-container': '#D8EFF7',
+        'on-info-container': '#0B2936',
+        'light-primary': '#012D1D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B4332',
+        'light-on-primary-container': '#CFFBE2',
+        'light-secondary': '#954A00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDCC6',
+        'light-on-secondary-container': '#502500',
+        'light-tertiary': '#401B1B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#5A302F',
+        'light-on-tertiary-container': '#FFDAD8',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FCF9F4',
+        'light-surface-dim': '#DCDAD5',
+        'light-surface-bright': '#FCF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EE',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E5E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#DDE4DE',
+        'light-on-surface-variant': '#414844',
+        'light-outline': '#717973',
+        'light-outline-variant': '#C1C8C2',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F3F0EB',
+        'light-inverse-primary': '#A5D0B9',
+        'dark-primary': '#A5D0B9',
+        'dark-on-primary': '#0E3727',
+        'dark-primary-container': '#1B4332',
+        'dark-on-primary-container': '#CFFBE2',
+        'dark-secondary': '#FFB785',
+        'dark-on-secondary': '#502500',
+        'dark-secondary-container': '#B65C01',
+        'dark-on-secondary-container': '#FFFBFF',
+        'dark-tertiary': '#F5B7B4',
+        'dark-on-tertiary': '#4C2524',
+        'dark-tertiary-container': '#5A302F',
+        'dark-on-tertiary-container': '#FFDAD8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131411',
+        'dark-on-background': '#E5E2DD',
+        'dark-surface': '#131411',
+        'dark-surface-dim': '#131411',
+        'dark-surface-bright': '#3A3936',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2A2A27',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DD',
+        'dark-surface-variant': '#414844',
+        'dark-on-surface-variant': '#C1C8C2',
+        'dark-outline': '#8B938D',
+        'dark-outline-variant': '#414844',
+        'dark-inverse-surface': '#E5E2DD',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#3F6653',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Desktop Sidebar -->
+    <aside class="hidden lg:flex lg:w-64 lg:flex-col lg:shrink-0 min-h-screen bg-light-surface-container-lowest border-r border-light-outline-variant/60">
+      <div class="p-gutter-lg border-b border-light-surface-container flex items-center gap-gutter-sm">
+        <a href="../home-dashboard/HomeDashboard.html" class="flex items-center gap-gutter-sm">
+          <span class="w-10 h-10 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0 shadow-sm">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M2 6.5A2.5 2.5 0 0 1 4.5 4H11v14H4.5A2.5 2.5 0 0 0 2 20.5z"></path>
+              <path d="M22 6.5A2.5 2.5 0 0 0 19.5 4H13v14h6.5a2.5 2.5 0 0 1 2.5 2.5z"></path>
+              <path d="M16 10.5l2.2-2.2L16 6.1" class="text-light-secondary" stroke="currentColor"></path>
+              <path d="M8 13.5l-2.2 2.2L8 17.9" class="text-light-secondary" stroke="currentColor"></path>
+            </svg>
+          </span>
+          <div>
+            <span class="font-headline text-headline-sm text-light-primary block leading-none">SwapShelf</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant block mt-1">Campus Exchange</span>
+          </div>
+        </a>
+      </div>
+
+      <nav class="flex-1 p-gutter-md flex flex-col gap-gutter-xs" aria-label="Main navigation">
+        <a href="../home-dashboard/HomeDashboard.html" class="flex items-center gap-gutter-sm px-3.5 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+          <span>Dashboard</span>
+        </a>
+        <a href="../explore-books/ExploreBooks.html" class="flex items-center gap-gutter-sm px-3.5 py-2.5 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm" aria-current="page">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">explore</span>
+          <span>Explore Books</span>
+        </a>
+        <a href="../add-book-listing/AddBookListing.html" class="flex items-center gap-gutter-sm px-3.5 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add_box</span>
+          <span>Add Listing</span>
+        </a>
+        <a href="../my-listings/MyListings.html" class="flex items-center gap-gutter-sm px-3.5 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">inventory_2</span>
+          <span>My Listings</span>
+        </a>
+        <a href="../favorites/Favorites.html" class="flex items-center justify-between gap-gutter-sm px-3.5 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <span class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite</span>
+            <span>Favorites</span>
+          </span>
+          <span class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-sm tabular-nums">4</span>
+        </a>
+        <a href="../my-exchanges/MyExchanges.html" class="flex items-center gap-gutter-sm px-3.5 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">swap_horiz</span>
+          <span>My Exchanges</span>
+        </a>
+        <div class="my-gutter-sm border-t border-light-surface-container"></div>
+        <a href="../student-profile/StudentProfile.html" class="flex items-center gap-gutter-sm px-3.5 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person</span>
+          <span>Student Profile</span>
+        </a>
+        <a href="../settings/Settings.html" class="flex items-center gap-gutter-sm px-3.5 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+          <span>Settings</span>
+        </a>
+        <a href="../ui-states/AdditionalUIStates.html" class="flex items-center gap-gutter-sm px-3.5 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">widgets</span>
+          <span>UI States</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0 pb-24 lg:pb-0">
+      <header class="sticky top-0 z-30 bg-light-surface/95 border-b border-light-outline-variant/60 px-gutter-md lg:px-gutter-xl py-3.5 flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm lg:hidden">
+          <button type="button" onclick="document.getElementById(&#39;mobile-nav-drawer&#39;).showModal()" aria-label="Open navigation menu" class="w-10 h-10 rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest flex items-center justify-center text-light-on-surface cursor-pointer">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          </button>
+          <span class="font-headline text-headline-sm text-light-primary">Explore Books</span>
+        </div>
+
+        <h1 class="hidden lg:block font-headline text-headline-md text-light-on-surface">Explore Campus Books</h1>
+
+        <div class="flex items-center gap-gutter-sm ml-auto">
+          <a href="../add-book-listing/AddBookListing.html" class="hidden sm:inline-flex items-center justify-center gap-gutter-xs px-4 py-2 rounded-DEFAULT bg-light-primary text-light-on-primary shadow-sm hover:bg-light-primary-container transition-colors duration-state-change font-label text-label-md">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_circle</span>
+            <span>List a Book</span>
+          </a>
+          <a href="../student-profile/StudentProfile.html" class="flex items-center gap-gutter-sm pl-1 pr-2.5 py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant/70">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBP0kh62AWDZ0ONfPy1GCRQkrsp0VH10KVEHPaT4IKJDnX8JJIcYNRoCfjrw0D6E9Z7xZ_tK8Hg3f59XaHxPhj0JcL0H83C5jKbNT3IwprGlsiVTBgausFKiVlXmdQQ_V6-VNAhOdkJ5tCnFwQZN9XhgXe0AE4l6fX2vyjI7w7k5N-P5BHORlRhj-1cD5NxogRsUUMXgmJxTmTwrqHwJDz9SEn387orUyVzbG012ueVXyoXUB7N" alt="Maya Lin" class="w-8 h-8 rounded-full object-cover" data-stitch-original-src="426602e0aa4d3d9d===../../images/avatar_maya.jpg">
+            <span class="hidden md:block font-label text-label-md text-light-on-surface">Maya Lin</span>
+          </a>
+        </div>
+      </header>
+
+      <main class="flex-1 px-gutter-md lg:px-gutter-xl py-gutter-lg max-w-[1360px] w-full mx-auto flex flex-col gap-gutter-lg">
+        <!-- Large Search & Controls Bar -->
+        <section class="bg-light-surface-container-lowest rounded-xl p-gutter-md lg:p-gutter-lg border border-light-outline-variant/60 shadow-sm flex flex-col gap-gutter-md">
+          <div class="flex flex-col md:flex-row gap-gutter-md items-stretch md:items-center">
+            <div class="relative flex-1 flex items-center">
+              <span aria-hidden="true" class="absolute left-4 text-light-on-surface-variant pointer-events-none flex items-center">
+                <span class="material-symbols-outlined text-[22px]">search</span>
+              </span>
+              <input id="explore-search" type="search" oninput="filterBooks()" placeholder="Search by book title, author, or subject..." class="w-full rounded-full border border-light-outline-variant bg-light-surface-container-low pl-11 pr-4 py-3 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:bg-light-surface-container-lowest focus:ring-2 focus:ring-light-primary/20 focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <select id="sort-select" onchange="filterBooks()" aria-label="Sort books" class="rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 font-label text-label-md text-light-on-surface focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+                <option value="newest">Sort: Newest</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="popular">Most Popular</option>
+              </select>
+
+              <!-- Grid / List Toggle -->
+              <div class="inline-flex rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-low p-1" role="group" aria-label="View mode">
+                <button type="button" id="btn-grid-view" onclick="setView(&#39;grid&#39;)" aria-label="Grid view" class="px-2.5 py-1.5 rounded-sm bg-light-surface-container-lowest text-light-primary shadow-sm cursor-pointer">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">grid_view</span>
+                </button>
+                <button type="button" id="btn-list-view" onclick="setView(&#39;list&#39;)" aria-label="List view" class="px-2.5 py-1.5 rounded-sm text-light-on-surface-variant hover:text-light-on-surface cursor-pointer">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">view_list</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Filter Chips & Dropdowns -->
+          <div class="flex flex-wrap items-center gap-gutter-sm pt-2 border-t border-light-surface-container">
+            <select id="cat-filter" onchange="filterBooks()" aria-label="Filter by category" class="rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-1.5 font-label text-label-md text-light-on-surface">
+              <option value="all">All Categories</option>
+              <option value="CompScience">CompScience</option>
+              <option value="Chemistry">Chemistry</option>
+              <option value="Economics">Economics</option>
+              <option value="Design &amp; UX">Design &amp; UX</option>
+              <option value="Mathematics">Mathematics</option>
+              <option value="Psychology">Psychology</option>
+            </select>
+
+            <select id="price-filter" onchange="filterBooks()" aria-label="Filter by price range" class="rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-1.5 font-label text-label-md text-light-on-surface">
+              <option value="all">Any Price</option>
+              <option value="under25">Under $25</option>
+              <option value="25to40">$25 – $40</option>
+            </select>
+
+            <select id="cond-filter" onchange="filterBooks()" aria-label="Filter by condition" class="rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-1.5 font-label text-label-md text-light-on-surface">
+              <option value="all">All Conditions</option>
+              <option value="Like New">Like New</option>
+              <option value="Good">Good</option>
+              <option value="Fair">Fair</option>
+            </select>
+
+            <select id="avail-filter" onchange="filterBooks()" aria-label="Filter by availability" class="rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-1.5 font-label text-label-md text-light-on-surface">
+              <option value="all">All Availability</option>
+              <option value="Available">Available</option>
+              <option value="Reserved">Reserved</option>
+            </select>
+
+            <span id="results-count" class="ml-auto font-body text-body-sm text-light-on-surface-variant tabular-nums">Showing 6 books</span>
+          </div>
+        </section>
+
+        <!-- Book Grid / List Container -->
+        <section id="books-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Book 1 -->
+          <article class="book-card h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 shadow-sm hover:shadow-md transition-shadow duration-state-change overflow-hidden flex flex-col" data-title="introduction to algorithms" data-author="thomas cormen" data-category="CompScience" data-price="38" data-condition="Like New" data-availability="Available">
+            <div class="book-media relative aspect-[3/4] max-h-56 bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9Ucip5G1hpwSNy6fpsl1cgiMVvj4nZDl_5DRuMtBCZ0qk0NPthnB4PthGCG6QoPv9JtkYGbiCFZ7C9rvUWNPGW1aMB06JT9EjAem0WaHDFl1iG3-8NbEshNDUHHCM8RvoV5xOpBOC6iq6TCBe-2eKd5qXx3vI6qD-Z3TCe-gfL5QgFNNfS9IFnp2-Xh0YU6GSyJUUD63xymrT0XGlwJ0QpPak18A6iAB_etu_DUwdvzp_w759pC4urNQ" alt="Algorithms &amp; Data" class="w-full h-full object-cover" data-stitch-original-src="f1f242907b592e64===../../images/book_algorithms.jpg">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm shadow-sm">Available</span>
+              <button type="button" onclick="toggleFav(this)" aria-label="Toggle favorite" class="absolute top-3 right-3 w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface flex items-center justify-center hover:text-light-secondary cursor-pointer">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+              <span class="font-label text-label-sm text-light-secondary uppercase tracking-wide">CompScience</span>
+              <h2 class="font-title text-title-md text-light-on-surface">Algorithms &amp; Data</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Thomas H. Cormen · Like New</p>
+              <div class="flex items-center gap-gutter-sm mt-auto pt-2">
+                <span class="font-headline text-headline-sm text-light-primary tabular-nums">$38.00</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums">$95.00</span>
+              </div>
+            </div>
+            <footer class="px-gutter-md pb-gutter-md pt-gutter-sm border-t border-light-surface-container flex items-center justify-between gap-gutter-sm">
+              <span class="font-body text-body-sm text-light-on-surface-variant">by Lucas M.</span>
+              <a href="../book-details/BookDetails.html" class="px-3.5 py-1.5 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors">View Details</a>
+            </footer>
+          </article>
+
+          <!-- Book 2 -->
+          <article class="book-card h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 shadow-sm hover:shadow-md transition-shadow duration-state-change overflow-hidden flex flex-col" data-title="organic chemistry principles" data-author="paula bruice" data-category="Chemistry" data-price="34" data-condition="Good" data-availability="Available">
+            <div class="book-media relative aspect-[3/4] max-h-56 bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC7swHxYZCHisJVARN2nsrtm6NDmyLaMKWtZaat6MVtYScxlUb6J0ga14-6il3VgpHYzKMbc-J8nsyIciJzsOFY5Q0Wk8LaEctfCSfdCrMxk2a_0ClSm-IIm-anmRS3h9q6FMxmKy59GCavuc7cf0ZbUTklP-16H96NlIsncakxFV2vyn7mVp01sahb0dgjn-K-866zr53NpKkjf-Q6huUhN-lJA0EebJC7cq3Tqv9H6PUIb16foBmHtVuH" alt="Organic Chemistry" class="w-full h-full object-cover" data-stitch-original-src="d96a12fc1995d233===../../images/book_organic_chem.jpg">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm shadow-sm">Available</span>
+              <button type="button" onclick="toggleFav(this)" aria-label="Toggle favorite" class="absolute top-3 right-3 w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-light-secondary flex items-center justify-center cursor-pointer">
+                <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+              <span class="font-label text-label-sm text-light-secondary uppercase tracking-wide">Chemistry</span>
+              <h2 class="font-title text-title-md text-light-on-surface">Organic Chemistry</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Paula Bruice · Good</p>
+              <div class="flex items-center gap-gutter-sm mt-auto pt-2">
+                <span class="font-headline text-headline-sm text-light-primary tabular-nums">$34.00</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums">$110.00</span>
+              </div>
+            </div>
+            <footer class="px-gutter-md pb-gutter-md pt-gutter-sm border-t border-light-surface-container flex items-center justify-between gap-gutter-sm">
+              <span class="font-body text-body-sm text-light-on-surface-variant">by Priya N.</span>
+              <a href="../book-details/BookDetails.html" class="px-3.5 py-1.5 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors">View Details</a>
+            </footer>
+          </article>
+
+          <!-- Book 3 -->
+          <article class="book-card h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 shadow-sm hover:shadow-md transition-shadow duration-state-change overflow-hidden flex flex-col" data-title="macroeconomics policy practice" data-author="frederic mishkin" data-category="Economics" data-price="26" data-condition="Good" data-availability="Reserved">
+            <div class="book-media relative aspect-[3/4] max-h-56 bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDuxc6Q0fKS6j8Lb8e0eWpRbP6OqkAqGWzpANHvwLZxPSPouPZ-d_XGzYOWtgufKqjFTdwvX7vHpGG9WC1FtUvUkzJYfPwRhs3CA1vN7As-OxQTeew-gm-MwsnV89Qyu-WGH020PutfTIjg_O1XXMeMUiQFMTLHzjcilY5KSg2z5fpp9XRKpFWTKVDTeZXalXYIl4OMyiNBTvXG6jCAJBUzC78PPEngvC2zOnau-bqNM8_RKc1TG491N3MoVjv3" alt="Macroeconomics Policy and Practice" class="w-full h-full object-cover" data-stitch-original-src="aa9156bf7a390fb9===../../images/book_macroeconomics.jpg">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm shadow-sm">Reserved</span>
+              <button type="button" onclick="toggleFav(this)" aria-label="Toggle favorite" class="absolute top-3 right-3 w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface flex items-center justify-center hover:text-light-secondary cursor-pointer">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+              <span class="font-label text-label-sm text-light-secondary uppercase tracking-wide">Economics</span>
+              <h2 class="font-title text-title-md text-light-on-surface">Macroeconomics</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Frederic Mishkin · Good</p>
+              <div class="flex items-center gap-gutter-sm mt-auto pt-2">
+                <span class="font-headline text-headline-sm text-light-primary tabular-nums">$26.00</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums">$78.00</span>
+              </div>
+            </div>
+            <footer class="px-gutter-md pb-gutter-md pt-gutter-sm border-t border-light-surface-container flex items-center justify-between gap-gutter-sm">
+              <span class="font-body text-body-sm text-light-on-surface-variant">by Daniel C.</span>
+              <a href="../book-details/BookDetails.html" class="px-3.5 py-1.5 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors">View Details</a>
+            </footer>
+          </article>
+
+          <!-- Book 4 -->
+          <article class="book-card h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 shadow-sm hover:shadow-md transition-shadow duration-state-change overflow-hidden flex flex-col" data-title="design of everyday interfaces" data-author="don norman" data-category="Design &amp; UX" data-price="18" data-condition="Like New" data-availability="Available">
+            <div class="book-media relative aspect-[3/4] max-h-56 bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCZIBDuGawmf3DQa0Yui3bvDHEyZVCnUAk_am_wYNmAybZzpcXTJMQ02JdciCKCwKdk2ebHEtWvcvfQBm3iRsdGRhVHQMhJtHck5x54MnexLMZO6EXQhdm1bCKCxjC08mStBNmsbuHu_KcnsTimWsKDfTtdQUcbfMdtRYwYehecvYoDYob-86zTcjBd-oxTcV_0R52x_7ok14HSnz3tcyVmkA0Y_FmYfpYzz8y1CIjX3-4p2kc6gpY4" alt="The Everyday Interfaces" class="w-full h-full object-cover" data-stitch-original-src="8ed237ccbd16e75e===../../images/book_ux_design.jpg">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm shadow-sm">Available</span>
+              <button type="button" onclick="toggleFav(this)" aria-label="Toggle favorite" class="absolute top-3 right-3 w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface flex items-center justify-center hover:text-light-secondary cursor-pointer">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+              <span class="font-label text-label-sm text-light-secondary uppercase tracking-wide">Design &amp; UX</span>
+              <h2 class="font-title text-title-md text-light-on-surface">Everyday Interfaces</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Don Norman · Like New</p>
+              <div class="flex items-center gap-gutter-sm mt-auto pt-2">
+                <span class="font-headline text-headline-sm text-light-primary tabular-nums">$18.00</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums">$36.00</span>
+              </div>
+            </div>
+            <footer class="px-gutter-md pb-gutter-md pt-gutter-sm border-t border-light-surface-container flex items-center justify-between gap-gutter-sm">
+              <span class="font-body text-body-sm text-light-on-surface-variant">by Sofia A.</span>
+              <a href="../book-details/BookDetails.html" class="px-3.5 py-1.5 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors">View Details</a>
+            </footer>
+          </article>
+
+          <!-- Book 5 -->
+          <article class="book-card h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 shadow-sm hover:shadow-md transition-shadow duration-state-change overflow-hidden flex flex-col" data-title="linear algebra done right" data-author="sheldon axler" data-category="Mathematics" data-price="24" data-condition="Like New" data-availability="Available">
+            <div class="book-media relative aspect-[3/4] max-h-56 bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDqRvhpRwIp4uE0I98sRUNfCzW7nJ6QOMO8xM3vvpDaTBprGHCvX4VfyYGTJJWZvbcEqHsXYew-j4IGp8DasDVn4hewAH2ljp8MDjJDhdmUtQKCpM_1JBaiwiPE21fgYRiWDzqGLBx8BGl4x0Wl8MjbfMnjbFVX6eja4uq3NXO0Svjq-kAaivmg_QAjH3gmcReoW2X6S8J4WKRh3Xnkl172PitXGJPE64UubklJt-cOpNTbFGRpuzwSremCwNA" alt="Linear Algebra" class="w-full h-full object-cover" data-stitch-original-src="2d39ba33a91b5850===../../images/book_linear_algebra.jpg">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm shadow-sm">Available</span>
+              <button type="button" onclick="toggleFav(this)" aria-label="Toggle favorite" class="absolute top-3 right-3 w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface flex items-center justify-center hover:text-light-secondary cursor-pointer">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+              <span class="font-label text-label-sm text-light-secondary uppercase tracking-wide">Mathematics</span>
+              <h2 class="font-title text-title-md text-light-on-surface">Linear Algebra</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Sheldon Axler · Like New</p>
+              <div class="flex items-center gap-gutter-sm mt-auto pt-2">
+                <span class="font-headline text-headline-sm text-light-primary tabular-nums">$24.00</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums">$64.00</span>
+              </div>
+            </div>
+            <footer class="px-gutter-md pb-gutter-md pt-gutter-sm border-t border-light-surface-container flex items-center justify-between gap-gutter-sm">
+              <span class="font-body text-body-sm text-light-on-surface-variant">by Maya L.</span>
+              <a href="../book-details/BookDetails.html" class="px-3.5 py-1.5 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors">View Details</a>
+            </footer>
+          </article>
+
+          <!-- Book 6 -->
+          <article class="book-card h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 shadow-sm hover:shadow-md transition-shadow duration-state-change overflow-hidden flex flex-col" data-title="cognitive psychology memory" data-author="bruce goldstein" data-category="Psychology" data-price="29" data-condition="Fair" data-availability="Available">
+            <div class="book-media relative aspect-[3/4] max-h-56 bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDLU9W-GAxOi1DMMq7v7evXiqhnGc20jLP09RvDgpZ1fdjEDQAnco6ZkbHTyopz2KscsdZW16753lKzqxZe6J2WzjA6P_PtQgXzTc5oZDlbf9KsSCd69077zxOtQ0itknHw9yIQ9XUwnXP77v5X76ROJKrYeWFYaiFpj0Oc82vMM7jvWxxCeAUn3Ne4izgmaPkwcvGD17SIUennKoPq1NmU2-QkkUQwSvIqOA8D6_m9iy8lYIp7oDYrtQk" alt="Cognitive Psychology &amp; Memory" class="w-full h-full object-cover" data-stitch-original-src="ea771825ca72b935===../../images/book_psychology.jpg">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm shadow-sm">Available</span>
+              <button type="button" onclick="toggleFav(this)" aria-label="Toggle favorite" class="absolute top-3 right-3 w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface flex items-center justify-center hover:text-light-secondary cursor-pointer">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+              <span class="font-label text-label-sm text-light-secondary uppercase tracking-wide">Psychology</span>
+              <h2 class="font-title text-title-md text-light-on-surface">Cognitive Psychology</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant">E. Bruce Goldstein · Fair</p>
+              <div class="flex items-center gap-gutter-sm mt-auto pt-2">
+                <span class="font-headline text-headline-sm text-light-primary tabular-nums">$29.00</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums">$88.00</span>
+              </div>
+            </div>
+            <footer class="px-gutter-md pb-gutter-md pt-gutter-sm border-t border-light-surface-container flex items-center justify-between gap-gutter-sm">
+              <span class="font-body text-body-sm text-light-on-surface-variant">by Lucas M.</span>
+              <a href="../book-details/BookDetails.html" class="px-3.5 py-1.5 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors">View Details</a>
+            </footer>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-light-surface-container-lowest border-t border-light-outline-variant/70 px-2 py-1.5 flex items-center justify-around" aria-label="Mobile quick navigation">
+    <a href="../home-dashboard/HomeDashboard.html" class="flex flex-col items-center gap-0.5 px-3 py-1 text-light-on-surface-variant">
+      <span class="material-symbols-outlined text-[22px]" aria-hidden="true">dashboard</span>
+      <span class="font-label text-label-sm">Home</span>
+    </a>
+    <a href="../explore-books/ExploreBooks.html" class="flex flex-col items-center gap-0.5 px-3 py-1 text-light-primary">
+      <span class="material-symbols-outlined text-[22px]" aria-hidden="true">explore</span>
+      <span class="font-label text-label-sm">Explore</span>
+    </a>
+    <a href="../add-book-listing/AddBookListing.html" class="flex flex-col items-center gap-0.5 px-3 py-1 text-light-secondary">
+      <span class="material-symbols-outlined text-[24px]" aria-hidden="true">add_circle</span>
+      <span class="font-label text-label-sm">Sell</span>
+    </a>
+    <a href="../favorites/Favorites.html" class="flex flex-col items-center gap-0.5 px-3 py-1 text-light-on-surface-variant">
+      <span class="material-symbols-outlined text-[22px]" aria-hidden="true">favorite</span>
+      <span class="font-label text-label-sm">Saved</span>
+    </a>
+    <a href="../student-profile/StudentProfile.html" class="flex flex-col items-center gap-0.5 px-3 py-1 text-light-on-surface-variant">
+      <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+      <span class="font-label text-label-sm">Profile</span>
+    </a>
+  </nav>
+
+  <dialog id="mobile-nav-drawer" class="m-0 h-full min-h-screen w-72 bg-light-surface-container-lowest text-light-on-surface border-r border-light-outline-variant shadow-xl p-gutter-lg backdrop:bg-light-on-surface/40">
+    <header class="flex items-center justify-between mb-gutter-lg">
+      <h2 class="font-headline text-headline-sm text-light-primary">SwapShelf</h2>
+      <button type="button" onclick="document.getElementById(&#39;mobile-nav-drawer&#39;).close()" aria-label="Close navigation" class="w-8 h-8 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low flex items-center justify-center">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <nav class="flex flex-col gap-gutter-xs">
+      <a href="../home-dashboard/HomeDashboard.html" class="px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg">Dashboard</a>
+      <a href="../explore-books/ExploreBooks.html" class="px-3 py-2.5 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-lg">Explore Books</a>
+      <a href="../add-book-listing/AddBookListing.html" class="px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg">Add Listing</a>
+      <a href="../my-listings/MyListings.html" class="px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg">My Listings</a>
+      <a href="../favorites/Favorites.html" class="px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg">Favorites</a>
+      <a href="../my-exchanges/MyExchanges.html" class="px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg">My Exchanges</a>
+      <a href="../student-profile/StudentProfile.html" class="px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg">Student Profile</a>
+      <a href="../settings/Settings.html" class="px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg">Settings</a>
+      <a href="../ui-states/AdditionalUIStates.html" class="px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg">UI States</a>
+    </nav>
+  </dialog>
+
+  <script>
+    function toggleFav(btn) {
+      const icon = btn.querySelector('.material-symbols-outlined');
+      const isFav = icon.textContent.trim() === 'favorite';
+      icon.textContent = isFav ? 'favorite_border' : 'favorite';
+      icon.style.fontVariationSettings = isFav ? "'FILL' 0" : "'FILL' 1";
+      btn.classList.toggle('text-light-secondary', !isFav);
+    }
+
+    function setView(mode) {
+      const container = document.getElementById('books-container');
+      const gridBtn = document.getElementById('btn-grid-view');
+      const listBtn = document.getElementById('btn-list-view');
+      const cards = document.querySelectorAll('.book-card');
+      if (mode === 'list') {
+        container.className = 'grid grid-cols-1 gap-gutter-md';
+        cards.forEach(c => {
+          c.classList.remove('flex-col');
+          c.classList.add('sm:flex-row');
+          c.querySelector('.book-media').classList.add('sm:w-44', 'sm:shrink-0');
+        });
+        listBtn.classList.add('bg-light-surface-container-lowest', 'text-light-primary', 'shadow-sm');
+        gridBtn.classList.remove('bg-light-surface-container-lowest', 'text-light-primary', 'shadow-sm');
+      } else {
+        container.className = 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch';
+        cards.forEach(c => {
+          c.classList.add('flex-col');
+          c.classList.remove('sm:flex-row');
+          c.querySelector('.book-media').classList.remove('sm:w-44', 'sm:shrink-0');
+        });
+        gridBtn.classList.add('bg-light-surface-container-lowest', 'text-light-primary', 'shadow-sm');
+        listBtn.classList.remove('bg-light-surface-container-lowest', 'text-light-primary', 'shadow-sm');
+      }
+    }
+
+    function filterBooks() {
+      const q = document.getElementById('explore-search').value.toLowerCase();
+      const cat = document.getElementById('cat-filter').value;
+      const price = document.getElementById('price-filter').value;
+      const cond = document.getElementById('cond-filter').value;
+      const avail = document.getElementById('avail-filter').value;
+      let count = 0;
+      document.querySelectorAll('.book-card').forEach(card => {
+        const matchQ = !q || card.dataset.title.includes(q) || card.dataset.author.includes(q) || card.dataset.category.toLowerCase().includes(q);
+        const matchCat = cat === 'all' || card.dataset.category === cat;
+        const p = Number(card.dataset.price);
+        const matchPrice = price === 'all' || (price === 'under25' && p < 25) || (price === '25to40' && p >= 25 && p <= 40);
+        const matchCond = cond === 'all' || card.dataset.condition === cond;
+        const matchAvail = avail === 'all' || card.dataset.availability === avail;
+        const visible = matchQ && matchCat && matchPrice && matchCond && matchAvail;
+        card.classList.toggle('hidden', !visible);
+        if (visible) count++;
+      });
+      document.getElementById('results-count').textContent = `Showing ${count} book${count === 1 ? '' : 's'}`;
+    }
+  </script>
+
+
+</body></html>
